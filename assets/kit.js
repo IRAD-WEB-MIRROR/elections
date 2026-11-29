@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Maalımat",
-   "kh1": "Tizmedegi jazuuñuzdu e-Irad'da teksheriñiz",
-   "kh2": "2027-jılkı shayloodogu baykoochular",
-   "kh3": "2027-jıldın 2-noyabrındagı jalpı shayloonun aldın ala kalendarı"
+   "kh1": "Shailoo komissiyasy 2027-jylky kampaniya boyuncha nuskamany jaryyalayt",
+   "kh2": "Tizmedegi jazuuñuzdu e-Irad'da teksheriñiz",
+   "kh3": "2027-jılkı shayloodogu baykoochular"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "Информация",
-   "kh1": "Проверьте свою запись в списке на e-Irad",
-   "kh2": "Наблюдатели на выборах 2027 года",
-   "kh3": "Предварительный календарь всеобщих выборов 2 ноября 2027 года"
+   "kh1": "Избирательная комиссия опубликует руководство по кампании 2027 года до начала выдвижения",
+   "kh2": "Проверьте свою запись в списке на e-Irad",
+   "kh3": "Наблюдатели на выборах 2027 года"
   }
  }
 });
